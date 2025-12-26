@@ -49,54 +49,54 @@ python scraper.py --company Jira --start_date 2024-01-01 --end_date 2024-06-30 -
 # Scraped reviews are stored in:
 output/reviews.json
 
-Each review includes:
+# Each review includes:
 
-    source
+#     source
 
-    company
+#     company
 
-    title
+#     title
 
-    review text
+#     review text
 
-    rating
+#     rating
 
-    reviewer
+#     reviewer
 
-    date
+#     date
 
-Note on Data Storage
+# Note on Data Storage
 
-The reviews.json file may appear empty if no reviews fall within the given date range or if a
-source returns no data. Successful runs are confirmed by terminal output showing the number of
-reviews saved.
+# The reviews.json file may appear empty if no reviews fall within the given date range or if a
+# source returns no data. Successful runs are confirmed by terminal output showing the number of
+# reviews saved.
 
-Features
+# Features
 
-Command-line input support
+# Command-line input support
 
-Source-based scraping
+# Source-based scraping
 
-Date range filtering
+# Date range filtering
 
-JSON output
+# JSON output
 
-Modular code structure
+# Modular code structure
 
-Conclusion
+# Conclusion
 
-This project demonstrates practical web scraping using Playwright with clean and maintainable
-Python code.
+# This project demonstrates practical web scraping using Playwright with clean and maintainable
+# Python code.
 
----
+# ---
 
-## ✅ Why this version is ideal
-✔ Very easy to read  
-✔ No unnecessary details  
-✔ Clear about output behavior  
-✔ Safe for evaluation  
-✔ Professional tone  
+# ## ✅ Why this version is ideal
+# ✔ Very easy to read  
+# ✔ No unnecessary details  
+# ✔ Clear about output behavior  
+# ✔ Safe for evaluation  
+# ✔ Professional tone  
 
-You can **paste this directly into `README.md` and submit**.
+# You can **paste this directly into `README.md` and submit**.
 
-If you want an **even shorter version (1-page)** or **academic style**, tell me and I’ll adjust it.
+# If you want an **even shorter version (1-page)** or **academic style**, tell me and I’ll adjust it.
